@@ -55,5 +55,6 @@ This function uses a pre-trained combined PGA/PCA model, and computes latent var
 >                  :                :        
 >          ["rc1SCANXX.nii","rc2SCANXX.nii"]]
 
-
+## Acknowledgements
+This work is funded as part of SP8 of the Human Brain Project (SGA1).
 
