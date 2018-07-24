@@ -57,5 +57,6 @@ This function uses a pre-trained combined PGA/PCA model, and computes latent var
     
 
 ## Acknowledgements
-This work is funded as part of SP8 of the Human Brain Project (SGA1).
+This project/research was supported by the HBP Medical Informatics Platform funded from the European Union’s Horizon 2020 Framework Programme for Research and Innovation under the Specific Grant Agreement No. 720270 (Human Brain Project SGA1).
+
 
